@@ -253,4 +253,4 @@ If you like this project:
 ---
 
 **Made by ANSHUL**
-URL :- fin-assist-ai-main.vercel.app
+URL :- https://finassist-ai-dusky.vercel.app/
